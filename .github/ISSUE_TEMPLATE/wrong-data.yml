@@ -1,0 +1,35 @@
+name: Report a wrong deadline or summary
+description: Something in a circular's file doesn't match the original
+labels: [bug]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Which file?
+      description: A link to the file in this repo
+    validations:
+      required: true
+  - type: input
+    id: original
+    attributes:
+      label: The original circular
+      description: A link to the PDF on ifsca.gov.in
+      placeholder: https://ifsca.gov.in/...
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What doesn't match?
+      description: What does our file say, and what does the circular say? Give the paragraph number if you can.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I checked this myself against the original circular
+          required: true
+        - label: I wrote this in my own words, not pasted from an AI tool
+          required: true
