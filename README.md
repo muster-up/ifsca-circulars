@@ -2,17 +2,17 @@
 
 Circulars from IFSCA, the regulator for the International Financial Services Centre in GIFT City, as plain data you can check.
 
-> Early days. The first circulars land here once [circular-reader](https://github.com/muster-up/circular-reader) reads them reliably.
+> Every circular from 2026 is here so far. Older years come later.
 
 ## What each file holds
 
-One file per circular, named by its date and subject, such as `2026/2026-11-25-cert-in-advisories.md`. Each file has
+One page per circular, named by its date, its subject and IFSCA's number for it, such as `2026/2026-11-25-adherence-to-advisories-and-vulnerability-notes-978.md`. Each file has
 
-- the number, date, subject, and who it applies to
-- deadlines, each with the paragraph it comes from
-- the earlier circulars it changes or refers to
-- a short summary where every line points to the paragraph that says it
+- the number, date, subject, who it applies to, and when it comes into force
+- deadlines, each with the paragraph it comes from and how its date was worked out
 - a link to IFSCA's original PDF
+
+Each file is a page for people. For code, [circulars.json](circulars.json) holds every circular's facts in one place, newest first. If the reader couldn't find something, its `missing` field says why. A scanned PDF has no text to read, so its page holds only what IFSCA's list says.
 
 ## How changes show up
 
@@ -20,7 +20,7 @@ When IFSCA amends a circular, the amending circular gets its own file that links
 
 ## How it's made
 
-[circular-reader](https://github.com/muster-up/circular-reader) writes every file. Summaries are drafted with AI, and a line is kept only if the paragraph it points to backs it up.
+[circular-reader](https://github.com/muster-up/circular-reader) writes every file with plain rules, no AI. Each file says which version of the reader wrote it.
 
 ## Rules we follow
 
@@ -34,4 +34,4 @@ This is an independent project by the team behind [Muster](https://musterup.in).
 
 ## License
 
-Our files, meaning the fields, summaries and links, are under [CC BY 4.0](LICENSE). The circulars themselves belong to IFSCA.
+Our files, meaning the fields and links, are under [CC BY 4.0](LICENSE). The circulars themselves belong to IFSCA.

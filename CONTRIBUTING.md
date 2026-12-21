@@ -11,7 +11,7 @@ This repo holds IFSCA circulars as plain data. People will use it to track deadl
 
 ## Spotted a mistake?
 
-Open a [Report a wrong deadline or summary](https://github.com/muster-up/ifsca-circulars/issues/new?template=wrong-data.yml) issue. A good report has
+Open a [Report a wrong deadline or fact](https://github.com/muster-up/ifsca-circulars/issues/new?template=wrong-data.yml) issue. A good report has
 
 - a link to our file
 - a link to the original circular on ifsca.gov.in
@@ -22,16 +22,15 @@ That's all it takes. You don't need to know any code.
 
 ## What a file holds
 
-Each circular gets one file, named by its date and subject, such as `2026/2026-11-25-cert-in-advisories.md`. Here's where every part comes from, so you know what to check.
+Each circular gets one file, named by its date, its subject and IFSCA's number for it, such as `2026/2026-11-25-adherence-to-advisories-and-vulnerability-notes-978.md`. Here's where every part comes from, so you know what to check.
 
 | Part | Where it comes from | What to check |
 |---|---|---|
 | number and date | the top of the circular | they match the PDF exactly |
 | who it's for | the "To" list | nobody is missing |
 | subject | the "Subject" or "Sub" line | it's the full subject, not cut short |
+| in force | the line that says when it takes effect | it matches the circular |
 | deadlines | the paragraphs | the date is right, and the rule shown matches the paragraph's words |
-| mentions | references to earlier circulars | each one points to the right circular |
-| summary | drafted with AI from the paragraphs | every line is backed up by the paragraph it cites |
 | link | IFSCA's site | it opens the right PDF |
 
 A deadline like "within thirty (30) days from the date of this circular" doesn't print a date, so the file works one out and shows the rule it used. Those are worth checking first.
@@ -94,7 +93,6 @@ Maintainers can say no to any contribution, even a correct one, if it doesn't fi
 
 ## Ground rules
 
-- Every summary line points to the paragraph that says it.
 - Don't add circular PDFs or their full text. Link to the original on ifsca.gov.in.
 - Leave out officers' names, emails and phone numbers.
 - We're not affiliated with IFSCA, so keep their logo and anything that looks official out.

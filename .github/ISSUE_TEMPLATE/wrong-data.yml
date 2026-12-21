@@ -1,4 +1,4 @@
-name: Report a wrong deadline or summary
+name: Report a wrong deadline or fact
 description: Something in a circular's file doesn't match the original
 labels: [bug]
 body:
