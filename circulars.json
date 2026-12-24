@@ -1,5 +1,61 @@
 [
   {
+    "ifsca_id": 990,
+    "title": "Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
+    "published": "2026-12-24",
+    "number": "IFSCA-PLNP/85/2025-Capital Markets",
+    "date": "2026-12-24",
+    "subject": "Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
+    "for": [
+      "Units in the International Financial Services Centres (“IFSC”)"
+    ],
+    "in_force": "with immediate effect",
+    "deadlines": [
+      {
+        "paragraph": "2",
+        "due": null,
+        "words": "by December 31, 2026",
+        "rule": "The old date. Paragraph 3 extends it to 31 March 2027."
+      },
+      {
+        "paragraph": "3",
+        "due": "2027-03-31",
+        "words": "extend the above-mentioned timeline till March 31, 2027",
+        "rule": "The circular extends an earlier deadline to this date."
+      },
+      {
+        "paragraph": "4",
+        "due": "2027-04-30",
+        "words": "extended to April 30, 2027",
+        "rule": "The circular extends an earlier deadline to this date."
+      }
+    ],
+    "missing": {},
+    "file": "2026/2026-12-24-extension-of-timeline-for-obtaining-international-990.md",
+    "pdf": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=96e7bcfa2a4692dcc04060412e113a9c&fileName=Extension_of_timeline_for_ISIN_transfer___Approved_20261224_0600.pdf",
+    "reader": "0.0.1"
+  },
+  {
+    "ifsca_id": 988,
+    "title": "Master Circular for recognised Stock Exchanges and recognised Clearing Corporations , updated as on December 22, 2026",
+    "published": "2026-12-22",
+    "number": "IFSCA/CMD/MIIT/MCSECC/2026-27",
+    "date": "2026-06-05",
+    "subject": "Master Circular for recognised Stock Exchanges and recognised Clearing Corporations",
+    "for": [
+      "All the recognised Stock Exchanges in the International Financial Services Centres (IFSC)",
+      "All the recognised Clearing Corporations in the IFSC",
+      "All the recognised Depositories in IFSC",
+      "All Broker Dealers and Clearing Members in the IFSC"
+    ],
+    "in_force": "from the date of its issuance",
+    "deadlines": [],
+    "missing": {},
+    "file": "2026/2026-12-22-master-circular-for-recognised-stock-exchanges-and-988.md",
+    "pdf": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=fc2cfb582037f82d92801abc77b9914d&fileName=Master_Circular_for_recognised_Stock_Exchanges_and_recognised_Clearing_Corporations_20261222_0711.pdf",
+    "reader": "0.0.1"
+  },
+  {
     "ifsca_id": 985,
     "title": "Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries",
     "published": "2026-12-11",
